@@ -1,0 +1,69 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+main {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 8px;
+    width: 40%;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#message {
+    color: red;
+}
+
+#battle-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.battle {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.pokemon-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.pokemon {
+    text-align: center;
+}
+
+.pokemon img {
+    width: 96px;
+    height: 96px;
+}
+
+.remove-button {
+    display: block;
+    margin-left: auto;
+}
